@@ -1,5 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
-
+const API_BASE = import.meta.env.VITE_API_URL || 'https://smart-exam-placement-system.onrender.com/api';
 export function getStoredToken() {
   return localStorage.getItem('preppulse_token');
 }
